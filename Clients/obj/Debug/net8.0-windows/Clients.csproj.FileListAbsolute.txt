@@ -1,0 +1,16 @@
+C:\Users\Aliye_aa81\source\repos\Server1\Clients\obj\Debug\net8.0-windows\Clients.csproj.GenerateResource.cache
+C:\Users\Aliye_aa81\source\repos\Server1\Clients\obj\Debug\net8.0-windows\Clients.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aliye_aa81\source\repos\Server1\Clients\obj\Debug\net8.0-windows\Clients.AssemblyInfoInputs.cache
+C:\Users\Aliye_aa81\source\repos\Server1\Clients\obj\Debug\net8.0-windows\Clients.AssemblyInfo.cs
+C:\Users\Aliye_aa81\source\repos\Server1\Clients\obj\Debug\net8.0-windows\Clients.csproj.CoreCompileInputs.cache
+C:\Users\Aliye_aa81\source\repos\Server1\Clients\bin\Debug\net8.0-windows\Clients.exe
+C:\Users\Aliye_aa81\source\repos\Server1\Clients\bin\Debug\net8.0-windows\Clients.deps.json
+C:\Users\Aliye_aa81\source\repos\Server1\Clients\bin\Debug\net8.0-windows\Clients.runtimeconfig.json
+C:\Users\Aliye_aa81\source\repos\Server1\Clients\bin\Debug\net8.0-windows\Clients.dll
+C:\Users\Aliye_aa81\source\repos\Server1\Clients\bin\Debug\net8.0-windows\Clients.pdb
+C:\Users\Aliye_aa81\source\repos\Server1\Clients\obj\Debug\net8.0-windows\Clients.Form1.resources
+C:\Users\Aliye_aa81\source\repos\Server1\Clients\obj\Debug\net8.0-windows\Clients.dll
+C:\Users\Aliye_aa81\source\repos\Server1\Clients\obj\Debug\net8.0-windows\refint\Clients.dll
+C:\Users\Aliye_aa81\source\repos\Server1\Clients\obj\Debug\net8.0-windows\Clients.pdb
+C:\Users\Aliye_aa81\source\repos\Server1\Clients\obj\Debug\net8.0-windows\Clients.genruntimeconfig.cache
+C:\Users\Aliye_aa81\source\repos\Server1\Clients\obj\Debug\net8.0-windows\ref\Clients.dll
